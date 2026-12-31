@@ -13,6 +13,7 @@
 | [`journal-club-ppt`](./journal-club-ppt) | **组会文献汇报 PPT**：将一篇或多篇学术论文 PDF 制作成可编辑的中文组会汇报 PPT（K105 模板，WorkBuddy slidep 适配版）。 | 学术论文汇报、组会 PPT 制作、文献精读演示 | [`SKILL.md`](./journal-club-ppt/SKILL.md) |
 | [`reverse-engineer-anything`](./reverse-engineer-anything) | **逆向工程（REA）**：对原生、.NET、Electron/JS、打包应用、固件与浏览器目标进行逆向分析与重建，支持构建 AgentEnv 环境包。 | 程序逆向、反编译分析、版本行为对比、Web 应用抓取重建 | [`SKILL.md`](./reverse-engineer-anything/SKILL.md) |
 | [`xxgg-ielts-answer-export`](./xxgg-ielts-answer-export) | **九分学长雅思作答导出**：抓取并整理本人账号在九分学长机考平台（桌面客户端）的雅思作答数据，输出结构化数据集供 AI 复盘分析。 | 雅思听力/阅读/写作作答备份、错题导出、薄弱项数据分析 | [`SKILL.md`](./xxgg-ielts-answer-export/SKILL.md) |
+| [`research-topic-design`](./research-topic-design) | **科研选题设计工作坊**：交互式引导科研选题、研究问题收敛、文献空白核验与候选方向对比，最终产出带可追溯证据与可执行研究设计的完整选题报告。 | 缺乏研究方向、选题过于宽泛、评估已有想法、在多个候选课题间做取舍 | [`SKILL.md`](./research-topic-design/SKILL.md) |
 
 ## 新增 Skill 规范
 
@@ -35,4 +36,4 @@ New-Item -ItemType Junction `
 
 > 提示：删除联接时请直接删除目标路径的联接文件夹本身，不要删除其内部子文件，否则会同步删除源目录中的文件。
 
-> 最后修改时间：2026-12-31 09:20:00
+> 最后修改时间：2026-12-31 09:23:00

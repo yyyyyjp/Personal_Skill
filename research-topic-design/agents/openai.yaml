@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Topic Workshop"
+  short_description: "Interactive, evidence-aware research topic selection"
+  default_prompt: "Use $research-topic-design to guide my research topic selection, presenting recommendations and asking for my choice at each stage."
