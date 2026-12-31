@@ -14,7 +14,7 @@ description: >-
 ## Hard Rules (Must Follow Every Time)
 
 1. **《知识讲解示范》渐进式讲解骨架（先懂原理，再看算例，最后落到电机应用）**
-   - 讲解任何新算法、新理论或电机控制模块时，参考工作区 [知识讲解示范.md](file:///f:/电机/电机学资料/知识讲解示范.md) 的行文节奏与结构，按以下主线展开（可根据问题体量灵活裁剪，但核心顺序不变）：
+   - 讲解任何新算法、新理论或电机控制模块时，参考 [知识讲解示范.md](./references/知识讲解示范.md) 的行文节奏与结构，按以下主线展开（可根据问题体量灵活裁剪，但核心顺序不变）：
      1. **开篇定调**：一句话说明学习路线（先理解作用 → 再理解公式/结构 → 手算极简数字例子 → 推广一般形式 → 电机控制应用与对比 → 互动小测）。
      2. **问题驱动（干什么的）**：先抛开专业名词和矩阵，用最简单的物理场景（如测电阻有误差）或生活/机械工程类比引出核心痛点，用一句话点破核心思想。
      3. **最小标量模型先行**：先从一维/标量最简模型（如 $y = ax$、$\hat y = wx$）讲清结构与核心公式；核心公式用 `\boxed{...}` 突出，并逐符号拆解物理含义、直观作用与典型取值（**所有物理量均附英文全称注释**）。
@@ -62,4 +62,4 @@ description: >-
    - Read [boundary-and-gap-detection.md](./references/boundary-and-gap-detection.md) when diagnosing cross-domain confusion.
 5. **Create & embed HTML artifact(s)**: Write `.html` widget(s) into the conversation's artifact directory (`UserFacing: true`, `RequestFeedback: false`), then embed them inline at the exact narrative positions in the response using `<agent-embed src="file:///..."></agent-embed>`.
 
-> 最后修改时间：2026-12-29 16:11:08
+> 最后修改时间：2026-12-31 09:39:38

@@ -23,7 +23,8 @@ motor-control-tutor/
 └── references/
     ├── boundary-and-gap-detection.md      # 前置边界声明与知识断层识别协议
     ├── pedagogy-and-visual-patterns.md    # 渐进式教学模板、机械-电气类比与可视化卡片规范
-    └── textbook-block-diagram-spec.md     # 课本级 SVG 控制框图绘制规范
+    ├── textbook-block-diagram-spec.md     # 课本级 SVG 控制框图绘制规范
+    └── 知识讲解示范.md                     # 完整渐进式讲解范例（RLS 与 Adaline）
 ```
 
-> 最后修改时间：2026-12-29 16:20:03
+> 最后修改时间：2026-12-31 09:39:38
