@@ -1,0 +1,24 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', fontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', left: 36, top: 28, width: 63, height: 6, background: '#32497B' }} />
+  <Box style={{ position: 'absolute', left: 36, top: 38, width: 45, height: 6, background: '#32497B' }} />
+  <Box style={{ position: 'absolute', left: 36, top: 49, width: 31, height: 6, background: '#32497B' }} />
+  <Box style={{ position: 'absolute', left: 1181, top: 686, width: 63, height: 6, background: '#32497B' }} />
+  <Box style={{ position: 'absolute', left: 1198, top: 676, width: 45, height: 6, background: '#32497B' }} />
+  <Box style={{ position: 'absolute', left: 1213, top: 665, width: 31, height: 6, background: '#32497B' }} />
+  <Box style={{ position: 'absolute', left: 90, top: 90, width: 1100, height: 540, border: '2px solid #A9B6D0', padding: 48, gap: 28 }}>
+    <Text style={{ fontSize: 36, fontWeight: 'bold', color: '#32497B' }}>目录</Text>
+    <Box style={{ width: 1000, height: 2, background: '#A9B6D0' }} />
+    <Box style={{ width: 1000, height: 72, flexDirection: 'row', alignItems: 'center', gap: 24, background: '#E9EDF5', padding: 16 }}>
+      <Text style={{ fontSize: 28, fontWeight: 'bold', color: '#32497B' }}>01</Text>
+      <Text style={{ fontSize: 20, color: '#252B35' }}>第一篇论文短题名</Text>
+    </Box>
+    <Box style={{ width: 1000, height: 72, flexDirection: 'row', alignItems: 'center', gap: 24, padding: 16 }}>
+      <Text style={{ fontSize: 28, fontWeight: 'bold', color: '#626873' }}>02</Text>
+      <Text style={{ fontSize: 20, color: '#252B35' }}>第二篇论文短题名</Text>
+    </Box>
+    <Box style={{ width: 1000, height: 72, flexDirection: 'row', alignItems: 'center', gap: 24, padding: 16 }}>
+      <Text style={{ fontSize: 28, fontWeight: 'bold', color: '#626873' }}>03</Text>
+      <Text style={{ fontSize: 20, color: '#252B35' }}>综合思考</Text>
+    </Box>
+  </Box>
+</Slide>

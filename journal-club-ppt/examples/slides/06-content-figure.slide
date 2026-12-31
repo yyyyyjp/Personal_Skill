@@ -1,0 +1,24 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', fontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', left: 36, top: 28, width: 63, height: 6, background: '#32497B' }} />
+  <Box style={{ position: 'absolute', left: 36, top: 38, width: 45, height: 6, background: '#32497B' }} />
+  <Box style={{ position: 'absolute', left: 36, top: 49, width: 31, height: 6, background: '#32497B' }} />
+  <Box style={{ position: 'absolute', left: 1181, top: 686, width: 63, height: 6, background: '#32497B' }} />
+  <Box style={{ position: 'absolute', left: 1198, top: 676, width: 45, height: 6, background: '#32497B' }} />
+  <Box style={{ position: 'absolute', left: 1213, top: 665, width: 31, height: 6, background: '#32497B' }} />
+  <Box style={{ position: 'absolute', left: 64, top: 56, width: 1150, height: 608, gap: 18 }}>
+    <Text style={{ fontSize: 18, color: '#626873' }}>1.4　主要结果与分析</Text>
+    <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#32497B' }}>本页具体主题：关键对照中的结果差异</Text>
+    <Box style={{ width: 1150, height: 3, background: '#32497B' }} />
+    <Box style={{ width: 1150, height: 420, flexDirection: 'row', gap: 24 }}>
+      <Box style={{ width: 720, height: 420, background: '#E9EDF5', justifyContent: 'center', alignItems: 'center' }}>
+        <Image src="assets/sample_figure.png" style={{ width: 680, height: 380, objectFit: 'contain' }} />
+      </Box>
+      <Box style={{ width: 406, height: 420, gap: 16, justifyContent: 'center' }}>
+        <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#32497B' }}>读图提示</Text>
+        <Text style={{ fontSize: 16, color: '#252B35', lineHeight: 1.6 }}>看哪个面板、比较什么组、关注何种趋势或差异；结合必要条件说明关键发现，不逐项复述数值。</Text>
+        <Text style={{ fontSize: 14, color: '#626873', lineHeight: 1.5 }}>图 3｜来源：第一作者等，2026，PDF 第 4 页（保留图例、刻度与单位）</Text>
+      </Box>
+    </Box>
+  </Box>
+  <Text style={{ position: 'absolute', left: 64, top: 676, fontSize: 14, color: '#626873' }}>6</Text>
+</Slide>

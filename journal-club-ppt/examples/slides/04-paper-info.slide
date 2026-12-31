@@ -1,0 +1,29 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', fontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', left: 36, top: 28, width: 63, height: 6, background: '#32497B' }} />
+  <Box style={{ position: 'absolute', left: 36, top: 38, width: 45, height: 6, background: '#32497B' }} />
+  <Box style={{ position: 'absolute', left: 36, top: 49, width: 31, height: 6, background: '#32497B' }} />
+  <Box style={{ position: 'absolute', left: 1181, top: 686, width: 63, height: 6, background: '#32497B' }} />
+  <Box style={{ position: 'absolute', left: 1198, top: 676, width: 45, height: 6, background: '#32497B' }} />
+  <Box style={{ position: 'absolute', left: 1213, top: 665, width: 31, height: 6, background: '#32497B' }} />
+  <Box style={{ position: 'absolute', left: 64, top: 56, width: 1150, height: 608, gap: 20 }}>
+    <Text style={{ fontSize: 18, color: '#626873' }}>1.1　文献基本信息</Text>
+    <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#32497B' }}>论文完整题名（原文题名，中文译名可另列）</Text>
+    <Box style={{ width: 1150, height: 3, background: '#32497B' }} />
+    <Box style={{ width: 1150, height: 420, flexDirection: 'row', gap: 24 }}>
+      <Box style={{ width: 560, gap: 16, background: '#E9EDF5', padding: 28 }}>
+        <Text style={{ fontSize: 16, color: '#626873' }}>作者</Text>
+        <Text style={{ fontSize: 18, color: '#252B35' }}>第一作者等（完整作者保留备注）</Text>
+        <Text style={{ fontSize: 16, color: '#626873' }}>发表载体与时间</Text>
+        <Text style={{ fontSize: 18, color: '#252B35' }}>期刊 / 会议，年份</Text>
+        <Text style={{ fontSize: 16, color: '#626873' }}>可核实标识</Text>
+        <Text style={{ fontSize: 18, color: '#252B35' }}>DOI 或 arXiv 编号</Text>
+      </Box>
+      <Box style={{ width: 566, gap: 16, border: '2px solid #A9B6D0', padding: 28 }}>
+        <Text style={{ fontSize: 16, color: '#626873' }}>主要研究内容</Text>
+        <Text style={{ fontSize: 18, color: '#252B35', lineHeight: 1.6 }}>用两三句说明本篇研究什么、为何进入这次汇报；不在此展开结果论证。</Text>
+        <Text style={{ fontSize: 16, color: '#626873' }}>关键词</Text>
+        <Text style={{ fontSize: 18, color: '#252B35' }}>关键词一 / 关键词二</Text>
+      </Box>
+    </Box>
+  </Box>
+</Slide>
